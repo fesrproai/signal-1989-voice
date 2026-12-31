@@ -1,0 +1,18 @@
+{
+  "name": "signal-1989-voice",
+  "version": "1.0.0",
+  "description": "Signal 1989 — Interactive Andes Radio Station Survival Voice-First NPC powered by Twilio ConversationRelay",
+  "type": "module",
+  "main": "src/server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
